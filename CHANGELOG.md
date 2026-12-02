@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.8 (3 Dec 2026)
+- Client care: a clawback is the broker's conflict, with no MFAA clause pinned to it (the code has none on clawback).
+  MFAA code 6.7 now sits on the refinance review it's about: no commission on a refinance that doesn't benefit the
+  client, unless they instruct it after advice.
+- Fact-find: a vulnerability flag no longer cites MFAA code 10.1, which is about financial difficulty. Financial
+  difficulty still points to 10.1: suggest the client contact their lender about varying repayments.
+- The README says Broker Sense is free in its beta until 1 May 2027.
+
 ## 2.0.7 (28 Oct 2026)
 - The listing and README say Australian finance brokers (no change to the skills).
 

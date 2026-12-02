@@ -18,9 +18,9 @@ Ask for the job in plain words ("write the file note from these notes", "which l
 ## Connecting Broker Sense
 The agents work on their own, from Claude's knowledge, and say when they couldn't check something. Connect the Broker Sense connector (on this plugin's Connectors tab) and they check lender policy, products, rates, schemes and costs against lenders' own documents (their public documents, and the broker-portal guides Broker Sense holds), with dates. Then set its tool permissions to Allow all, for read and write tools, so it doesn't stop to ask before each lookup or record. Broker Sense is for licensed Australian brokers: you verify your credit representative number once.
 
-**Cost:** this plugin is free. Broker Sense is free in its beta, until 1 February 2027. After that it has a free plan of 2 questions a day, or A$53.90 a month (A$383.90 a year) incl. GST per broker for unlimited questions. Brokers who subscribe during the beta pay half, A$26.95 a month (A$191.95 a year), for as long as they stay subscribed. Support staff are free. Current plans: https://app.loadingsense.com/subscribe
+**Cost:** this plugin is free. Broker Sense is free in its beta, until 1 May 2027. After that it has a free plan of 2 questions a day, or A$53.90 a month (A$383.90 a year) incl. GST per broker for unlimited questions. Brokers who subscribe during the beta pay half, A$26.95 a month (A$191.95 a year), for as long as they stay subscribed. Support staff are free. Current plans: https://app.loadingsense.com/subscribe
 
 ## Data
 Nothing is stored by this plugin: client details stay in your Claude account. Broker Sense receives scenarios described in bands (LVR, income range, loan purpose), never client names, contact details, addresses or exact figures.
 
-From LoadingSense (https://loadingsense.com). Version 2.0.7. Want the team tailored to your firm (your panel, templates and trackers)? Trepside builds that: https://trepside.com
+From LoadingSense (https://loadingsense.com). Version 2.0.8. Want the team tailored to your firm (your panel, templates and trackers)? Trepside builds that: https://trepside.com

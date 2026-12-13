@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.0.9 (14 Dec 2026)
+- Four skills rewritten in full, from research checked 3 Dec 2026:
+  - **Compliance guide:** the answer first, then the steps with their deadlines and records, whose call it is, and
+    the source for each layer (law, ASIC, code, licensee, practice). A sourced map of obligations by stage, and what a
+    file reviewer expects (RG 273, REP 840). MFAA clauses cite the code dated 26 Sept 2026.
+  - **Marketing advisor:** the month's plan, referral partners, past clients, reviews and the Google profile, and an
+    advertising check on every draft (RG 234, June 2026). New: being found in AI answers (AEO), with steps a firm can
+    take itself.
+  - **Deal plan:** whether the credit is regulated first, and when a business purpose declaration fails. Deal-killers
+    with fixes, checks by deal type (commercial, construction, development, company and trust borrowers, private
+    lenders, alt doc), and recording in Broker Sense only after the broker confirms.
+  - **Contracts and research:** every date with its working, checks by document (contract, off the plan, strata,
+    lease, valuation, approval), and a state-by-state reference for cooling-off, finance clauses and disclosure.
+- **Marketing advisor designs too:** posts and templates from the firm's own brand guide, logo and example posts, made
+  in Canva when it's connected, or handed over as a layout spec.
+- **Every skill** starts from what's already there: the project's files, its own references and anything attached to the
+  chat, before its own defaults. It says which file shaped the answer, and asks for one you'd expect but it can't find.
+
 ## 2.0.8 (3 Dec 2026)
 - Client care: a clawback is the broker's conflict, with no MFAA clause pinned to it (the code has none on clawback).
   MFAA code 6.7 now sits on the refinance review it's about: no commission on a refinance that doesn't benefit the

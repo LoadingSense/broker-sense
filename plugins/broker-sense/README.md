@@ -11,9 +11,9 @@ Ask for the job in plain words ("write the file note from these notes", "which l
 - **Lender strategy**: Which lenders will take this deal, the rule that decides it, and what to ask the BDM. Every line sourced and dated.
 - **BID file note**: The best-interests file note in your template, with the cost difference from Broker Sense, what was said checked against what was sighted, and nothing you didn't say.
 - **Deal plan**: Complex and commercial deals: the plan for the BDM conversation, what credit will focus on, and the questions to ask.
-- **Contracts and research**: Reads contracts of sale, leases, strata and valuation reports and pulls out what matters for the loan.
+- **Contracts and research**: Reads contracts of sale, leases, strata and valuation reports and lender documents, and pulls out the dates, conditions and anything that matters for the loan.
 - **Client care**: Your book working for you. Who to call this week and why, with the client emails and the lender repricing requests drafted.
-- **Marketing advisor**: What to do this month and the words to do it: referral partners, past clients, newsletters and posts, within credit advertising rules.
+- **Marketing advisor**: What to do this month and the words to do it: referral partners, past clients, newsletters and posts, and being found in AI answers, within credit advertising rules.
 
 ## Connecting Broker Sense
 The agents work on their own, from Claude's knowledge, and say when they couldn't check something. Connect the Broker Sense connector (on this plugin's Connectors tab) and they check lender policy, products, rates, schemes and costs against lenders' own documents (their public documents, and the broker-portal guides Broker Sense holds), with dates. Then set its tool permissions to Allow all, for read and write tools, so it doesn't stop to ask before each lookup or record. Broker Sense is for licensed Australian brokers: you verify your credit representative number once.
@@ -23,4 +23,4 @@ The agents work on their own, from Claude's knowledge, and say when they couldn'
 ## Data
 Nothing is stored by this plugin: client details stay in your Claude account. Broker Sense receives scenarios described in bands (LVR, income range, loan purpose), never client names, contact details, addresses or exact figures.
 
-From LoadingSense (https://loadingsense.com). Version 2.0.8. Want the team tailored to your firm (your panel, templates and trackers)? Trepside builds that: https://trepside.com
+From LoadingSense (https://loadingsense.com). Version 2.0.9. Want the team tailored to your firm (your panel, templates and trackers)? Trepside builds that: https://trepside.com

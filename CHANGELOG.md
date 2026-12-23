@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.10 (23 Dec 2026)
+- **What goes to Broker Sense, in full:** scenarios go in bands, never with a client's name, contact details or address.
+  Its calculators take the exact amounts they need (an income, a price, a loan amount), used for the calculation and not
+  stored. The README and every skill said no exact figures at all, which was wrong for the calculators.
+- **Lookups when they help:** the skills no longer check Broker Sense's fields and follow-ups at the start of every
+  conversation. They say when each one is useful, such as when you come back to an earlier deal.
+- **Permissions are yours:** the skills and README no longer suggest a permission setting for the connector or for
+  scheduled runs.
+- The plugin's links go to brokersense.com.au.
+
 ## 2.0.9 (14 Dec 2026)
 - Four skills rewritten in full, from research checked 3 Dec 2026:
   - **Compliance guide:** the answer first, then the steps with their deadlines and records, whose call it is, and

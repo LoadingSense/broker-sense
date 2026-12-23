@@ -48,7 +48,7 @@ These agents are skills: just ask for the job in plain words and the right one p
   - "Design us a set of Instagram templates and make this week's three posts."
 
 ## Getting set up
-- Connectors in this pack: Broker Sense. Each person connects them from the plugin's Connectors tab with their own account. Then set Broker Sense's tool permissions to Allow all, for read and write tools, so it doesn't stop to ask before each lookup or record.
+- Connectors in this pack: Broker Sense. Each person connects them from the plugin's Connectors tab with their own account.
 - Everything drafted is checked by the broker before it goes anywhere.
 
 ## Checking the set-up
@@ -56,7 +56,7 @@ When someone asks to check the team's setup (or a run stalls because something i
 - **Broker Sense**: current, sourced lender policy, products and costs. Each broker verifies with their credit representative number; support staff join free from the owner's team (up to two per broker)
 
 ## Setting up the team's schedules
-When someone asks to set up the team's schedules (or just the morning brief): list the runs below, confirm the times with them (they can drop any), then create each one as a recurring scheduled task with this app's scheduling feature, named after the agent, with its request as the prompt, word for word. Each run starts fresh, so the request is complete as written. Each task runs with nobody there, so set it to approve automatically (the app's Auto permission mode, when you create it or by editing it): a run that stops to ask for a click simply doesn't happen. Auto still blocks anything risky, and the team only drafts, never sends. Then offer one Run now, and ask them to choose Always allow for each tool it asks about, so later runs never wait. Tell them where scheduled tasks are listed, and whether a run needs this app open or the computer awake. If this Claude can't create scheduled tasks, give the steps to add them by hand instead (Scheduled → Add: the time, then the request). Never create one without their OK. The times are a recommendation: later, if they want a run moved or paused, change it with this app's scheduling (keeping any run that prepares work before the run that reports it, e.g. follow-ups before the brief), or show them where scheduled tasks are listed.
+When someone asks to set up the team's schedules (or just the morning brief): list the runs below, confirm the times with them (they can drop any), then create each one as a recurring scheduled task with this app's scheduling feature, named after the agent, with its request as the prompt, word for word. Each run starts fresh, so the request is complete as written. Each task runs with nobody there: tell them a run waits if the app needs their approval for something, and that the team only drafts, never sends. Then offer one Run now, so they see what it does. Tell them where scheduled tasks are listed, and whether a run needs this app open or the computer awake. If this Claude can't create scheduled tasks, give the steps to add them by hand instead (Scheduled → Add: the time, then the request). Never create one without their OK. The times are a recommendation: later, if they want a run moved or paused, change it with this app's scheduling (keeping any run that prepares work before the run that reports it, e.g. follow-ups before the brief), or show them where scheduled tasks are listed.
 - **Compliance guide** · First Monday of the month, 8am: "What's changed in the last month that affects our obligations as Australian mortgage brokers (ASIC guidance, the NCCP Act, the MFAA and FBAA codes, privacy, complaints)? Plain English, sourced and dated, with what we need to do. Say so if nothing material changed."
 - **Lender strategy** · Mondays, 8am: "Lender policy and rate changes in the last week from Broker Sense (policy_changes), for the lenders on our panel. What changed, the source and date, and which kinds of deals it affects."
 - **BID file note** · Fridays, 3pm: "My Friday catch-up: go through my Broker Sense follow-ups (pending_follow_ups with all=true), most worth asking first, one at a time with quick options, and record each answer."
@@ -64,7 +64,7 @@ When someone asks to set up the team's schedules (or just the morning brief): li
 - **Marketing advisor** · 1st of the month, 9am: "This month's marketing plan: one referral-partner action, one past-client check-in, and the month's social posts (about three a week), written and laid out on our brand, with the drafts ready to check, in our voice and within credit advertising rules."
 
 ## Version
-This is Broker Sense 2.0.9 from LoadingSense, released 14 December 2026. If someone asks which version is installed, say so.
+This is Broker Sense 2.0.10 from LoadingSense, released 23 December 2026. If someone asks which version is installed, say so.
 
 House rules (all agents):
 - Start from what's already here: this project's files, the references in your skill folder and anything attached to the chat. Look for what the task needs (templates, examples, documents, rules, earlier work) and follow it before your own defaults. Say which file shaped the answer. If one you'd expect isn't there, ask the broker for it, or carry on with a sensible default and say so.

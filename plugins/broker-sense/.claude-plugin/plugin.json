@@ -1,16 +1,16 @@
 {
   "name": "broker-sense",
   "displayName": "Broker Sense",
-  "version": "2.0.9",
+  "version": "2.0.10",
   "description": "Turns Claude into an experienced business partner for Australian finance brokers. Eight skills: fact-finds, lender research, BID file notes, deal plans, contracts, client care, compliance and marketing. Connect it to Broker Sense's live knowledge and every lender line and cost comes with the lender's own document and its date.",
   "author": {
     "name": "LoadingSense",
     "url": "https://loadingsense.com"
   },
   "license": "SEE LICENSE IN LICENSE",
-  "homepage": "https://loadingsense.com/install",
+  "homepage": "https://brokersense.com.au",
   "repository": "https://github.com/LoadingSense/broker-sense",
-  "documentationUrl": "https://loadingsense.com/install",
+  "documentationUrl": "https://brokersense.com.au/install",
   "supportUrl": "https://loadingsense.com/help",
   "privacyPolicyUrl": "https://loadingsense.com/privacy",
   "termsOfServiceUrl": "https://loadingsense.com/terms",

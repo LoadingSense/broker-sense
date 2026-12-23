@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.11 (23 Dec 2026)
+- **Sharing your questions is your choice:** Broker Sense now asks when you connect whether you'll share your questions
+  to help improve it. The question starts on Yes, and No thanks turns it off. You can change it any time on your account
+  page. If you connected before this version, sharing is off until you answer.
+- **With sharing off,** the agents send nothing for research. They can offer to send one question, and only do it if you
+  say yes. You get the same answers either way.
+- The README says what sharing covers, on and off.
+
 ## 2.0.10 (23 Dec 2026)
 - **What goes to Broker Sense, in full:** scenarios go in bands, never with a client's name, contact details or address.
   Its calculators take the exact amounts they need (an income, a price, a loan amount), used for the calculation and not

@@ -32,6 +32,14 @@ ChatGPT, Microsoft 365 Copilot, Grok and others: connect Broker Sense directly. 
 The plugin is in [`plugins/broker-sense`](plugins/broker-sense): its [README](plugins/broker-sense/README.md) lists the
 skills, what Broker Sense costs, and how your clients' data is handled. Changes are in [CHANGELOG.md](CHANGELOG.md).
 
+## Your questions, your choice
+
+When you connect, Broker Sense asks whether you'll share your questions to help improve it. The question starts on Yes, and
+No thanks turns it off. You can change it any time on [your account page](https://app.loadingsense.com/portal#sharing). With it
+off, nothing goes to research unless you say yes to sending that one question. The plugin's
+[README](plugins/broker-sense/README.md) says what sharing covers, and the [privacy policy](https://loadingsense.com/privacy#sharing)
+has it in full.
+
 ## More about Broker Sense
 
 - [What it does, with a real answer replayed](https://brokersense.com.au)
